@@ -24,28 +24,27 @@
   category: working-paper
   venue: SSRN Working Paper
   year: 2026
-  status: SSRN working paper, October 2026
+  status: SSRN working paper, December 2026
   featured: true
   summary: >-
     An indefinitely repeated prisoner’s dilemma in which the continuation probability
     depends on how many players cooperate. A 2×2 laboratory experiment tests whether the
-    payoff from mutual cooperation and the continuation probability it induces act as
+    payoff and the continuation probability associated with mutual cooperation act as
     substitutes in sustaining cooperation.
   abstract: >-
     I introduce an indefinitely repeated prisoner’s dilemma in which the continuation
-    probability depends on how many players cooperate. Theoretically, the payoff from
-    mutual cooperation and the continuation probability it induces act as substitutes in
-    sustaining cooperative equilibria. I test this in a laboratory experiment with a 2×2
-    between-subjects design that independently varies these two parameters. Three results
-    emerge. First, an increase in the continuation probability associated with joint
-    cooperation promotes cooperation only when it makes cooperation sustainable in
-    equilibrium. Second, early in the experiment, payoff incentives raise cooperation more
-    than theoretically equivalent continuation incentives; this asymmetry disappears with
-    experience. Third, estimated strategies display substitutability between the two
-    forces once treatments are matched on strategic uncertainty.
+    probability depends on how many players cooperate. Theoretically, the payoff and
+    continuation probability associated with mutual cooperation are substitutes in
+    sustaining cooperative equilibria. I test this in a laboratory experiment
+    independently varying both parameters. First, a higher continuation probability
+    associated with joint cooperation promotes cooperation only when it makes cooperation
+    sustainable in equilibrium. Second, payoff incentives initially raise cooperation more
+    than theoretically equivalent continuation incentives; this asymmetry vanishes with
+    experience. Third, estimated strategies display this substitutability once treatments
+    are matched on strategic uncertainty.
   links:
     - label: Paper (PDF)
-      url: /files/WCDC_WP_10-19-26.pdf
+      url: /files/WCDC_WP.pdf
       kind: pdf
     - label: SSRN
       url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7637778
