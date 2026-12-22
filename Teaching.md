@@ -3,6 +3,7 @@ layout: default
 title: Teaching
 heading: Teaching
 permalink: /teaching/
+body_class: page-sections
 description: >-
   Teaching experience of Ivan Dedyukhin: instructor of record for Fundamentals of
   Economics for Business I at Indiana University Bloomington, plus teaching assistant

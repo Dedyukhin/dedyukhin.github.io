@@ -3,6 +3,7 @@ layout: default
 title: Research
 heading: Research
 permalink: /research/
+body_class: page-sections
 description: >-
   Working papers, publications and work in progress by Ivan Dedyukhin on cooperation
   under strategic uncertainty, repeated games, perceptions of AI assistance, and

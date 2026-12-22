@@ -1,15 +1,13 @@
 /**
  * Ivan Dedyukhin - academic website
  *
- * Three small progressive enhancements, no dependencies:
+ * Two small progressive enhancements, no dependencies:
  *   1. Disclosure controls (abstracts, student feedback)
- *   2. Compact navigation menu on small screens
- *   3. Copy-to-clipboard for the email address
+ *   2. Copy-to-clipboard for the email address
  *
  * Every element this file touches is fully usable without JavaScript: the
  * disclosure panels render open and their triggers stay hidden until wired up
- * here, the navigation list is a plain visible list until collapsed here, and
- * the email address is plain selectable text with its "Copy" hint hidden.
+ * here, and the email address is plain selectable text with its "Copy" hint hidden.
  */
 (function () {
     'use strict';
@@ -44,59 +42,6 @@
                 setDisclosure(trigger, panel, !isOpen);
             });
         });
-    }
-
-    /* --------------------------------------------------------------------
-       Compact navigation
-       -------------------------------------------------------------------- */
-    function initNav() {
-        var toggle = document.querySelector('.nav-toggle');
-        if (!toggle) {
-            return;
-        }
-
-        var list = document.getElementById(toggle.getAttribute('aria-controls'));
-        if (!list) {
-            return;
-        }
-
-        function close() {
-            toggle.setAttribute('aria-expanded', 'false');
-            list.classList.remove('is-open');
-        }
-
-        toggle.addEventListener('click', function () {
-            var isOpen = toggle.getAttribute('aria-expanded') === 'true';
-            toggle.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
-            list.classList.toggle('is-open', !isOpen);
-        });
-
-        // Close on Escape, and after following a link on a small screen.
-        document.addEventListener('keydown', function (event) {
-            if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
-                close();
-                toggle.focus();
-            }
-        });
-
-        Array.prototype.forEach.call(list.querySelectorAll('a'), function (link) {
-            link.addEventListener('click', close);
-        });
-
-        // Reset state when the menu button is no longer displayed.
-        if (window.matchMedia) {
-            var wide = window.matchMedia('(min-width: 761px)');
-            var onChange = function (event) {
-                if (event.matches) {
-                    close();
-                }
-            };
-            if (wide.addEventListener) {
-                wide.addEventListener('change', onChange);
-            } else if (wide.addListener) {
-                wide.addListener(onChange);
-            }
-        }
     }
 
     /* --------------------------------------------------------------------
@@ -165,7 +110,6 @@
 
     function init() {
         initDisclosures();
-        initNav();
         initCopy();
     }
 

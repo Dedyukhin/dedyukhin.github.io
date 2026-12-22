@@ -2,6 +2,7 @@
 layout: default
 title: Home
 permalink: /
+body_class: page-home
 description: >-
   Ivan Dedyukhin is a PhD candidate in economics at Indiana University Bloomington
   working in experimental economics, game theory and behavioral economics. Research
