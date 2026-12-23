@@ -9,6 +9,7 @@ layout: default
 title: Job Market
 heading: Job Market
 permalink: /job-market/
+body_class: page-sections
 description: >-
   Job-market information for Ivan Dedyukhin, PhD candidate in economics at Indiana
   University Bloomington: job market paper, CV, research fields and contact details.

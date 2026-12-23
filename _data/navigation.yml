@@ -16,7 +16,5 @@ docs:
   # - title: Job Market
   #   url: /job-market/
 
-  # `style: button` renders this item as the prominent outlined nav action.
   - title: CV
     url: /CV/
-    style: button
